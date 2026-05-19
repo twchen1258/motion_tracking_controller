@@ -25,5 +25,5 @@ target_include_directories(
 target_link_libraries(${PROJECT_NAME} Eigen3::Eigen)
 
 ament_auto_package(
-    INSTALL_TO_SHARE config launch
+    INSTALL_TO_SHARE config launch mjcf
 )
